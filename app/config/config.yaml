@@ -1,0 +1,25 @@
+
+database:
+  postgres:
+    host: localhost
+    port: 5432
+    user: postgres_user
+    password: postgres_password
+    database: feature_store
+  mongo:
+    host: localhost
+    port: 27017
+    user: mongo_user
+    password: mongo_password
+    database: feature_store_mongo
+
+cache:
+  ttl_seconds: 600
+
+api:
+  host: 0.0.0.0
+  port: 8000
+
+airflow:
+  dag_name: feature_store_pipeline
+  schedule: "0 * * * *"
